@@ -1,0 +1,56 @@
+:root{
+--bg: #f6f8fa;
+--card: #fff;
+--accent:#0b7285;
+}
+
+body{font-family:sans-serif, system-ui, Arial; background:var(--bg); margin:0; padding:20px}
+
+.container{max-width:900px;margin:0 auto;background:var(--card);padding:20px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+
+input,button{padding:8px 12px;margin:6px 0;border-radius:6px;border:1px solid #ddd}
+
+button {
+    background-color: #999b969a;
+}
+
+button:hover {
+    background-color: #92898900;
+}
+
+.loginButton:hover {
+    background-color: rgb(52, 209, 52);
+}
+
+.closeButton {
+    color: #f0f4f7;
+    background-color: #a9aeb427;
+    align-items: flex-end;
+}
+
+.closeButton:hover{
+    background-color: red;
+}
+
+nav {
+    background-color: #2285f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav a {
+    margin:30px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover, a:focus {
+        text-decoration: underline; 
+        color: #f0f4f7; 
+}
+
+
